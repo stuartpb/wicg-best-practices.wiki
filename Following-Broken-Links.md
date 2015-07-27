@@ -10,7 +10,7 @@ Start removing elements of the URL that refer to revisions, versions, or dates a
 
 ## Do a web search
 
-Try plugging the URL into Google or DuckDuckGo and seeing if that tells you where the content went.
+Try plugging the URL into Google or DuckDuckGo and seeing if that tells you where the content went. (If you know the title of the page you were going to, you can also try searching for that.)
 
 ## Use the Internet Archive
 
