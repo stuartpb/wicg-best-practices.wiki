@@ -8,9 +8,9 @@ Start removing elements of the URL, separated by slashes, from right to left, an
 
 Start removing elements of the URL that refer to revisions, versions, or dates and see if you eventually find a canonical document or redirect.
 
-## Do a Google search
+## Do a web search
 
-Try plugging the URL into Google (or DuckDuckGo) and seeing if that tells you where the content went.
+Try plugging the URL into Google or DuckDuckGo and seeing if that tells you where the content went.
 
 ## Use the Internet Archive
 
